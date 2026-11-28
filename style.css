@@ -1,0 +1,140 @@
+body {
+        background-color: white;
+        color: #a8c5e3;
+        font-family: 'Lato', sans-serif;
+        font-size: 16px;
+        font-weight: bold;
+        text-align: center;
+        margin: 0;
+        padding: 40px;
+    }
+
+    .container {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    h1 {
+        font-family: Georgia, serif;
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+
+    .main-image {
+        display: block;
+        width: 75%;
+        height: auto;
+        margin: 0 auto 25px auto;
+    }
+
+    .info {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .dropdown {
+        color: #7799bd;
+        font-size: 18px;
+        font-weight: bold;
+        margin: 20px 0;
+    }
+
+    .dropdown summary {
+        cursor: pointer;
+    }
+
+    .dropdown-text {
+        margin-top: 10px;
+        line-height: 1.6;
+        text-align: justify;
+        font-weight: normal;
+    }
+
+    /* ❄️ Snowflakes */
+    #snow {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+        z-index: 9999;
+    }
+
+    .snowflake {
+        position: absolute;
+        top: -30px;
+        color: #a8c5e3;
+        animation: fall linear infinite;
+        font-weight: normal;
+    }
+
+
+    @keyframes fall {
+        0% {
+            transform: translate(-20px, -30px) rotate(0deg);
+        }
+
+        25% {
+            transform: translate(30px, 25vh) rotate(90deg);
+        }
+
+        50% {
+            transform: translate(-30px, 50vh) rotate(180deg);
+        }
+
+        75% {
+            transform: translate(30px, 75vh) rotate(270deg);
+        }
+
+        100% {
+            transform: translate(-20px, 110vh) rotate(360deg);
+        }
+    }
+
+    /* Phone */
+    @media (max-width: 600px) {
+        body {
+            padding: 25px 15px;
+            font-size: 16px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .main-image {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .info {
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .dropdown {
+            color: #a8c5e3;
+            font-size: 17px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .dropdown-text {
+            margin-top: 10px;
+            line-height: 1.6;
+            text-align: justify;
+            font-size: 12px;
+            font-weight: bold;
+        }
+    }
+
+    a {
+    color: #587ead;
+    text-decoration: none;
+    font: inherit;
+}
+
+a:hover {
+    text-decoration: underline;
+}
