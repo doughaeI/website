@@ -1,11 +1,12 @@
 document.addEventListener("contextmenu", function(e) {
-    if (e.target.closest(".protected-image")) {
+    if (e.target.closest("img")) {
         e.preventDefault();
+        return false;
     }
 });
 
 document.addEventListener("dragstart", function(e) {
-    if (e.target.closest(".protected-image")) {
+    if (e.target.closest("img")) {
         e.preventDefault();
     }
 });
