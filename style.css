@@ -138,3 +138,11 @@ body {
 a:hover {
     text-decoration: underline;
 }
+
+
+img {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
