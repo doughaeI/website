@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="img/icon.png">
+<title>kats ♡ page</title>
+
+<style>
+:root{
+  --primary-color: #9bb5e5;
+  --text-color: #56607e;
+  --accent-bg: #edf2fb;
+  --card-bg: #d8e2f5;
+  --container-bg: snow;
+  --page-bg: #f1f6fd;
+  --profile-picture: url(https://file.garden/aZG5Yf3ch2qR4slV/sunday%20pfp%20cropped%202);
+  --banner-picture: url(https://file.garden/aZG5Yf3ch2qR4slV/pngs/sky.jpg);
+  --border-width: 9px;
+  --border-style: solid;
+  --border-image: url(https://file.garden/aZG5Yf3ch2qR4slV/pngs/u2.png) 7 fill round;
+}
+
+html {
+  overscroll-behavior: none;
+}
+
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: transparent;
+}
+
+* {
+  scrollbar-width: none; 
+}
+
+* {
+  -ms-overflow-style: none;
+}
+    
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: "basiic";
+  color: var(--text-color);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--page-bg);
+  background-image: url();
+  background-size: fill;
+  background-position: center;
+  background-repeat: repeat;
+}
+
+
+/* CUSTOM FONT */
+@font-face {
+  font-family: basiic;
+  src: url(https://files.catbox.moe/jtvuhg.ttf);
+}
+  
+.wrapper {
+  transform: scale(1);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.container-outer {
+  border-width: var(--border-width);
+  border-style: var(--border-style);
+  border-image: var(--border-image);
+}
+
+.container {
+  margin: 10px;
+  padding: 20px;
+  max-width: 555px;
+  background: var(--container-bg);
+  border-radius: 20px;
+}
+
+.header {
+  position: relative;
+}
+
+.site-title {
+  font-size: 30px;
+  letter-spacing: 0.3rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  font-family:"garamond";
+}
+
+.banner {
+  height: 200px;
+  border-radius: 10px;
+  border: 3px outset var(--primary-color);
+  background: var(--banner-picture);
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.profile-unit {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  margin-top: -60px;
+  padding-left: 20px;
+
+  position: relative;
+  z-index: 5;
+}
+
+.profile-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.profile-border {
+  width: 90px;
+  height: 90px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-width: var(--border-width);
+  border-style: var(--border-style);
+  border-image: var(--border-image);
+}
+
+.profile {
+  width: 90px;
+  height: 90px;
+  border-radius: 10px;
+
+  background-image: var(--profile-picture);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.status-bubble {
+  font-size: 11px;
+  padding: 3px 6px;
+
+  color: var(--text-color);
+  background: var(--page-bg);
+
+  border-radius: 999px;
+  border: 1px solid var(--primary-color);
+  box-shadow: 0 0 0 2px var(--accent-bg);
+
+  white-space: nowrap;
+}
+
+.cover-desc {
+  font-size: 12px;
+  width: 100%;
+  max-width: 360px;
+  height: 40px;
+
+  overflow: auto;
+
+  color: var(--primary-color);
+  background-color: var(--accent-bg);
+
+  padding: 10px;
+  margin: 3px;
+  border-radius: 6px;
+
+  position: relative;
+  top: 70px;
+}
+
+.nav {
+  margin-top: 14px;
+
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  padding: 16px;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+
+  color: var(--primary-color);
+  background-image: linear-gradient(to bottom,  var(--page-bg),  var(--card-bg));
+
+  border-radius: 80px;
+  box-shadow: 0 0 0 2px var(--primary-color);
+
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-5px) scale(1.08) rotate(-1deg);
+  box-shadow: 0 6px 0 var(--primary-color); 
+}
+
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 3px 0 var(--primary-color);
+}
+
+.main-text {
+  margin-top: 20px;
+  max-height: 230px;
+  overflow: auto;
+
+  font-size: 13px;
+  text-align: justify;
+  padding: 0;
+
+  border-width: var(--border-width);
+  border-style: var(--border-style);
+  border-image: var(--border-image);
+}
+
+.main-text p {
+  padding: 10px;
+  letter-spacing: 0.07rem;
+}
+
+.main-text img {
+  padding: 10px;
+  letter-spacing: 0.07rem;
+}
+  
+.link-style a {
+  color: var(--primary-color);
+  text-decoration-style: wavy;
+}
+
+.link-style a:hover {
+  font-style: italic;
+}
+
+.text-box-headers {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  padding: 10px;
+  margin: 0 2px 5px;
+  letter-spacing: 0.09rem;
+
+  font-size: 20px;
+  text-align: center;
+  line-height: 20px;
+  font-family:"garamond";
+
+  background: var(--container-bg);
+  border-bottom: 1px dashed var(--text-color);
+  border-radius: 5px 5px 0px 0px;
+}
+  
+.grid {
+  margin-top: 20px;
+  display: grid;
+  
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.card {
+  height: 100px;
+  padding: 10px;
+  overflow-y: auto;
+
+  text-align: justify;
+  background-image: linear-gradient(to bottom,  var(--page-bg),  var(--card-bg));
+
+  border: 2px outset var(--primary-color);
+  border-radius: 10px;
+
+  transition: all 0.25s ease;
+}
+
+.card p {
+  letter-spacing: 0.07rem;
+}
+
+.card:hover {
+  transform: translateY(-6px) rotate(1deg) scale(1.02);
+  box-shadow: 0 8px 0 var(--primary-color);
+}
+
+.card:nth-child(even):hover {
+  transform: translateY(-6px) rotate(-1deg) scale(1.02);
+}
+
+.card.image-card {
+  padding: 0;
+  height: 120px;
+  overflow: hidden;
+}
+
+.card.image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+footer {
+}
+
+footer .inner p {
+  font-size: 13px;
+  text-align: center;
+}
+
+footer a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline wavy 1.5px;
+}
+
+@media (max-width: 600px) {
+
+    .grid {
+      align-content: center;
+    }
+
+    .profile-unit {
+        margin-top: -60px;
+        padding-left: 0;
+        text-align: center;
+      transform: scale(0.9);
+    }
+  
+  .btn {
+     transform: scale(0.9);
+    line-height: 0.5;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+    
+<div class="container-outer">
+<div class="container">
+
+<div class="header">
+
+    <div class="site-title">kats ♡ page</div>
+    <div class="banner"></div>
+    <div class="profile-unit">
+
+        <div class="profile-stack">
+
+            <div class="profile-border">
+                <div class="profile"></div>
+            </div>
+          
+            <div class="status-bubble">
+                ily sunday
+            </div>
+
+        </div>
+
+        <div class="cover-desc">
+          <p>fall first to fly to more distant stars.</p>
+        </div>
+
+    </div>
+</div>
+  
+<div class="nav">
+    <a href="https://x.com/svndayhsr" class="btn">main twitter</a>
+</div>
+
+<div class="main-text link-style">
+
+    <div class="text-box-headers">account info</div>
+
+<img src="https://i.pinimg.com/736x/80/bc/db/80bcdb38bb5a74d8ba054d4f5c78d958.jpg"
+    style="width:150px; float:right;">
+
+<p>hello! my name is <a href="#">kat</a>, my personality type is infj phleg. i looove sunday, hes my favorite character in all of fictional media and i deeply relate to him (same personality type, ayy). i also want to clarify im not a yume/selfshipper, please do not make such assumptions about me. my feelings towards sunday are much more complex than that. i resonate and cherish his character, that is all. i do not ship myself with him, i dont even have a sona... i just love him on a personal level.</p>
+
+<p>i dont really care about shipping and i never did, to be honest. this is about essentially any and every character, and its the same with sunday. i see sunday as a solo character and headcanon him as aroace, so <a href="#">i do not ship him with anyone</a>. the mutuals i have do not reflect my own taste in ships; like i said, i dont care about any ship so i really dont mind whatever someone ships.</p>
+
+<img src="https://i.pinimg.com/736x/0c/9a/b7/0c9ab750ce9d3615d13d96c8df5e060b.jpg"
+     style="width:150px; float:left;">
+     
+<p>i adore analyzing characters and having <a href="#">long conversations</a> with people i like. my dislikes are the exact opposite: i dislike short conversations as they feel pointless and i didnt learn anything from them and people that dont appreciate analyzing characters because its "not that deep" "youre making it more serious than it is". i also really dislike people that act smarter/put themselves above others for being misinformed and not knowing something, as well as impatient people. i also hate gossipping or "vagueposting" especially on private accounts.</p>
+
+<p>basically, if you want to get on my good side i hope you have knowledge on authors and like deep philosophical and psychological things and youre a nice person that doesnt gossip (yes, if you gossip about your oomfs i do think youre a bad person. thats high school bully behavior and incredibly cowardly and hypocritical to do).</p>
+</div>
+
+<div class="grid">
+  
+    <div class="card link-style">i dont have a dni but i mute annoying people or stantwt accounts that hate on characters 24/7 to get attention</div>
+
+    <div class="card image-card">
+        <img src="https://file.garden/aZG5Yf3ch2qR4slV/pngs/city.jpg">
+    </div>
+
+    <div class="card link-style">
+    my favs <3 <br>  <a href="#">SUNDAY</a>, sandrone, columbina, robin, elysia, phainon, mitya, lyney and lynette
+    </div>
+
+</div>
+
+</div>
+</div>
+
+<footer>
+  <div class="inner">
+    <p>
+      website ownership of &copy; <a href="https://x.com/svndayhsr" target="_blank">kat</a>. <br> 
+      do not recreate.
+    </p>
+  </div>
+</footer>
+
+</div>
+
+<script>
+var colour = "random";
+var sparkles = 50;
+var palette = [
+  "#9bb5e5",
+  "#9bb5e5",
+  "#9bb5e5",
+  "#9bb5e5",
+  "#9bb5e5",
+  "#9bb5e5"
+];
+
+var x = ox = 400;
+var y = oy = 300;
+var swide = 800;
+var shigh = 600;
+var sleft = sdown = 0;
+var tiny = new Array();
+var star = new Array();
+var starv = new Array();
+var starx = new Array();
+var stary = new Array();
+var tinyx = new Array();
+var tinyy = new Array();
+var tinyv = new Array();
+
+window.onload = function () {
+  if (document.getElementById) {
+    var i, rats, rlef, rdow;
+    for (var i = 0; i < sparkles; i++) {
+      rats = createDiv(3, 3);
+      rats.style.visibility = "hidden";
+      rats.style.zIndex = "999";
+      document.body.appendChild(tiny[i] = rats);
+      starv[i] = 0;
+      tinyv[i] = 0;
+
+      rats = createDiv(5, 5);
+      rats.style.backgroundColor = "transparent";
+      rats.style.visibility = "hidden";
+      rats.style.zIndex = "999";
+
+      rlef = createDiv(1, 5);
+      rdow = createDiv(5, 1);
+      rats.appendChild(rlef);
+      rats.appendChild(rdow);
+      rlef.style.top = "2px";
+      rlef.style.left = "0px";
+      rdow.style.top = "0px";
+      rdow.style.left = "2px";
+      document.body.appendChild(star[i] = rats);
+    }
+    set_width();
+    sparkle();
+  }
+};
+
+function sparkle() {
+  var c;
+  if (Math.abs(x - ox) > 1 || Math.abs(y - oy) > 1) {
+    ox = x;
+    oy = y;
+    for (c = 0; c < sparkles; c++) if (!starv[c]) {
+      var ccol = (colour == "random") ? newColour() : colour;
+      star[c].style.left = (starx[c] = x) + "px";
+      star[c].style.top = (stary[c] = y + 1) + "px";
+      star[c].style.clip = "rect(0px, 5px, 5px, 0px)";
+      star[c].childNodes[0].style.backgroundColor = star[c].childNodes[1].style.backgroundColor = ccol;
+      star[c].style.boxShadow = "0 0 6px " + ccol + ", 0 0 10px " + ccol;
+      star[c].style.visibility = "visible";
+      starv[c] = 50;
+      break;
+    }
+  }
+  for (c = 0; c < sparkles; c++) {
+    if (starv[c]) update_star(c);
+    if (tinyv[c]) update_tiny(c);
+  }
+  setTimeout("sparkle()", 40);
+}
+
+function update_star(i) {
+  if (--starv[i] == 25) star[i].style.clip = "rect(1px, 4px, 4px, 1px)";
+  if (starv[i]) {
+    stary[i] += 1 + Math.random() * 3;
+    starx[i] += (i % 5 - 2) / 5;
+    if (stary[i] < shigh + sdown) {
+      star[i].style.top = stary[i] + "px";
+      star[i].style.left = starx[i] + "px";
+    } else {
+      star[i].style.visibility = "hidden";
+      starv[i] = 0;
+      return;
+    }
+  } else {
+    tinyv[i] = 50;
+    tiny[i].style.top = (tinyy[i] = stary[i]) + "px";
+    tiny[i].style.left = (tinyx[i] = starx[i]) + "px";
+    tiny[i].style.width = "2px";
+    tiny[i].style.height = "2px";
+    tiny[i].style.backgroundColor = star[i].childNodes[0].style.backgroundColor;
+    tiny[i].style.boxShadow = star[i].style.boxShadow;
+    star[i].style.visibility = "hidden";
+    tiny[i].style.visibility = "visible";
+  }
+}
+
+function update_tiny(i) {
+  if (--tinyv[i] == 25) {
+    tiny[i].style.width = "1px";
+    tiny[i].style.height = "1px";
+  }
+  if (tinyv[i]) {
+    tinyy[i] += 1 + Math.random() * 3;
+    tinyx[i] += (i % 5 - 2) / 5;
+    if (tinyy[i] < shigh + sdown) {
+      tiny[i].style.top = tinyy[i] + "px";
+      tiny[i].style.left = tinyx[i] + "px";
+    } else {
+      tiny[i].style.visibility = "hidden";
+      tinyv[i] = 0;
+      return;
+    }
+  } else tiny[i].style.visibility = "hidden";
+}
+
+document.onmousemove = mouse;
+function mouse(e) {
+  if (e) {
+    y = e.pageY;
+    x = e.pageX;
+  } else {
+    set_scroll();
+    y = event.y + sdown;
+    x = event.x + sleft;
+  }
+}
+
+window.onscroll = set_scroll;
+function set_scroll() {
+  if (typeof(self.pageYOffset) == 'number') {
+    sdown = self.pageYOffset;
+    sleft = self.pageXOffset;
+  } else if (document.body && (document.body.scrollTop || document.body.scrollLeft)) {
+    sdown = document.body.scrollTop;
+    sleft = document.body.scrollLeft;
+  } else if (document.documentElement && (document.documentElement.scrollTop || document.documentElement.scrollLeft)) {
+    sleft = document.documentElement.scrollLeft;
+    sdown = document.documentElement.scrollTop;
+  } else {
+    sdown = 0;
+    sleft = 0;
+  }
+}
+
+window.onresize = set_width;
+function set_width() {
+  var sw_min = 999999;
+  var sh_min = 999999;
+  if (document.documentElement && document.documentElement.clientWidth) {
+    if (document.documentElement.clientWidth > 0) sw_min = document.documentElement.clientWidth;
+    if (document.documentElement.clientHeight > 0) sh_min = document.documentElement.clientHeight;
+  }
+  if (typeof(self.innerWidth) == 'number' && self.innerWidth) {
+    if (self.innerWidth > 0 && self.innerWidth < sw_min) sw_min = self.innerWidth;
+    if (self.innerHeight > 0 && self.innerHeight < sh_min) sh_min = self.innerHeight;
+  }
+  if (document.body.clientWidth) {
+    if (document.body.clientWidth > 0 && document.body.clientWidth < sw_min) sw_min = document.body.clientWidth;
+    if (document.body.clientHeight > 0 && document.body.clientHeight < sh_min) sh_min = document.body.clientHeight;
+  }
+  if (sw_min == 999999 || sh_min == 999999) {
+    sw_min = 800;
+    sh_min = 600;
+  }
+  swide = sw_min;
+  shigh = sh_min;
+}
+
+function createDiv(height, width) {
+  var div = document.createElement("div");
+  div.style.position = "absolute";
+  div.style.height = height + "px";
+  div.style.width = width + "px";
+  div.style.overflow = "hidden";
+  return div;
+}
+
+function newColour() {
+  return palette[Math.floor(Math.random() * palette.length)];
+}
+// ]]>
+    </script>
+
+</body>
+</html>
